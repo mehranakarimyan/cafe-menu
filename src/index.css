@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: "Vazirmatn Variable", "Vazirmatn", Tahoma, sans-serif; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; color: #29231F; background: #F5F0E8; font-synthesis: none; text-rendering: optimizeLegibility; }
+html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+body { margin: 0; min-width: 320px; line-height: 1.7; }
+button, input { font: inherit; }
+a, button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+em { font-style: normal; } /* فارسی حالت ایتالیک ندارد؛ تأکید با تغییر وزن فونت انجام می‌شود */
+::selection { background: #D8C3A5; color: #3B2922; }
+.container-shell { width: min(1200px, calc(100% - 48px)); margin-inline: auto; }
+.nav-link { position: relative; color: #6f655d; font-size: 13px; font-weight: 500; transition: color .2s; }
+.nav-link::after { position: absolute; bottom: -8px; inset-inline-start: 0; height: 1px; width: 0; background: #3B2922; content: ""; transition: width .25s; }
+.nav-link:hover { color: #3B2922; }
+.nav-link:hover::after { width: 100%; }
+.eyebrow { color: #94785f; font-size: 13px; font-weight: 600; }
+.section-title { color: #3B2922; font-weight: 700; font-size: clamp(2.2rem, 4.4vw, 3.8rem); line-height: 1.4; }
+.section-title em { font-weight: 300; }
+.scrollbar-none { scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }
+/* فاصله‌ی بین حروف در خط فارسی باعث جدا شدن حروف متصل می‌شود؛ همیشه صفر بماند */
+[dir="rtl"] * { letter-spacing: 0 !important; }
+@media (min-width: 768px) { .container-shell { width: min(1200px, calc(100% - 80px)); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
